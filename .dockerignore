@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+storage/db.json
+storage/imports/*
+!storage/imports/.gitkeep
+*.log
+.git/
+.DS_Store
+npm-debug.log
